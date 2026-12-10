@@ -31,3 +31,37 @@ Configure environment variables in your environment (see `.env.example`):
 - `npm run build` — Build the React client bundle into `dist/`.
 - `npm run start` — Start the production server (`node server.ts`).
 - `npm run lint` — Run TypeScript type checking (`tsc --noEmit`).
+
+##. Application Architecture
+Present
+
+Includes:
+- React 19 + TypeScript + Vite frontend
+- Express + Node.js backend
+- API routes and middleware
+- JWT authentication and role-based access
+- MongoDB/Mongoose models
+- Request/response flow
+- Architecture diagram section
+
+## Setup and Installation
+Present
+
+Includes:
+- Prerequisites
+- Git clone commands
+- npm install
+- .env configuration
+- MongoDB Atlas setup
+- Local MongoDB setup
+
+## Instructions to Run
+Present
+
+Includes:
+- npm run dev
+- Local application URL
+- API health check
+- Type checking
+- Production build
+- Production start
