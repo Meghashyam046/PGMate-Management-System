@@ -1,0 +1,6 @@
+{
+  "name": "PGMate - Smart PG Management System",
+  "description": "Digital Paying Guest management platform for owners and tenants to manage rooms, allocations, complaints, and notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

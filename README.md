@@ -1,11 +1,33 @@
-<div align="center">
+# PGMate — Smart PG Management System
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+PGMate is a full-stack Paying Guest (PG) property management system built with React, TypeScript, Tailwind CSS, Express.js, and MongoDB/Mongoose.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Owner Portal
+- **Dashboard**: Occupancy rate, bed capacity summary, pending tenant allocations, complaint counts, and recent activity.
+- **Room Management**: Create, update, filter, and delete rooms with automatic `availableBeds` and status calculation (`Available`, `Partially Occupied`, `Full`, `Maintenance`).
+- **Tenant Management**: View registered tenants, approve and allocate tenants to available rooms, transfer rooms, and vacate tenants.
+- **Complaint Management**: Filter complaints by status and priority, progress tickets (`Open` → `In Progress` → `Resolved`), or delete entries.
+- **Notice Board**: Publish, edit, and remove announcements visible to all residents.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Tenant Portal
+- **Dashboard**: View room allocation status, personal complaint summary, and latest announcements.
+- **My Room**: Inspect assigned room number, floor, room type, monthly rent, and check-in date.
+- **Complaints**: Submit maintenance complaints with priority levels and track resolution progress.
+- **Notice Board & Profile**: Read property notices and update contact details.
 
-</div>
+## Environment Variables
+
+Configure environment variables in your environment (see `.env.example`):
+
+- `MONGO_URI` *(optional)* — MongoDB Atlas connection string. When omitted in local/preview mode, PGMate uses the built-in server-side persistent JSON store (`.data/pgmate-db.json`).
+- `JWT_SECRET` *(optional in dev, recommended in production)* — Secret key used to sign JWT session tokens.
+- `APP_URL` *(optional)* — Allowed origin URL for CORS.
+
+## Scripts
+
+- `npm run dev` — Start the Express + Vite development server on port `3000`.
+- `npm run build` — Build the React client bundle into `dist/`.
+- `npm run start` — Start the production server (`node server.ts`).
+- `npm run lint` — Run TypeScript type checking (`tsc --noEmit`).
