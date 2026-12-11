@@ -40,10 +40,8 @@ export const LoginPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#f4f6fb] lg:grid lg:grid-cols-12">
-      {/* Left Form Column */}
-      <div className="flex flex-col justify-center px-6 py-12 sm:px-12 lg:col-span-6 lg:px-16 xl:px-24">
-        <div className="mx-auto w-full max-w-md rounded-2xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
+    <div className="flex min-h-screen items-center justify-center bg-[#f4f6fb] px-4 py-12 sm:px-6">
+      <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
           <div className="mb-7">
             <span className="bg-gradient-to-r from-indigo-600 to-teal-600 bg-clip-text text-2xl font-bold tracking-tight text-transparent">
               PGMate
@@ -128,29 +126,6 @@ export const LoginPage: React.FC = () => {
               Create an owner or tenant account
             </Link>
           </p>
-        </div>
-      </div>
-
-      {/* Right Visual Showcase Column */}
-      <div className="relative hidden overflow-hidden bg-slate-900 lg:col-span-6 lg:flex lg:flex-col lg:justify-end">
-        <img
-          src="/src/assets/images/pg_building_exterior_1796814908023.jpg"
-          alt="PGMate smart co-living residence exterior"
-          referrerPolicy="no-referrer"
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/55 to-indigo-950/35" />
-
-        <div className="relative z-10 p-12 text-white xl:p-16">
-          <p className="text-sm font-semibold text-teal-300">Smart PG Management System</p>
-          <h2 className="mt-3 max-w-lg text-3xl font-bold leading-snug tracking-tight [text-wrap:balance]">
-            Rooms, Rent Follow-ups, Weekly Mess Menu &amp; Live Notices in One Place.
-          </h2>
-          <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-200">
-            Built for PG owners and residents to coordinate bed allocations, maintenance tickets,
-            gallery tours, and monthly rent tracking effortlessly.
-          </p>
-        </div>
       </div>
     </div>
   );
